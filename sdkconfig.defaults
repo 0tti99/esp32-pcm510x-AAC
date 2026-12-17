@@ -6066,3 +6066,7 @@ CONFIG_BTDM_CTRL_MODE_BR_EDR_ONLY=y
 # CONFIG_SPIRAM is not set
 # BLE Mesh is built on BLE (and not needed for audio)
 # CONFIG_BLE_MESH is not set
+# Music only: no hands-free calls, no serial port over Bluetooth, no album art
+# CONFIG_BT_HFP_ENABLE is not set
+# CONFIG_BT_SPP_ENABLED is not set
+# CONFIG_BT_AVRCP_CT_COVER_ART_ENABLED is not set

@@ -61,6 +61,7 @@
 #endif
 
 /// the ESP8266 does not have enough memory
-#ifndef ESP8266
+/// (local change: HELIX_DISABLE_SBR also turns it off, see platformio.ini)
+#if !defined(ESP8266) && !defined(HELIX_DISABLE_SBR)
 #  define HELIX_FEATURE_AUDIO_CODEC_AAC_SBR
 #endif
